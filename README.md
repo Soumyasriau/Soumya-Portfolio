@@ -4,7 +4,7 @@ Welcome to my personal portfolio! This repository contains the source code for m
 
 ## 🔗 Live Portfolio
 
-**Visit my portfolio:** https://soumya-portfolio-nu-ebon.vercel.app/**
+**Visit my portfolio:** https://soumya-portfolio-nu-ebon.vercel.app/
 
 ## 👩‍💻 About Me
 
